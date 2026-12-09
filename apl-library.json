@@ -1,20 +1,20 @@
 {
-  "name": "dlab_ai_forward",
-  "package": "dlab-ai-forward",
-  "version": "1.0.0",
-  "title": "مكتبة dlab_ai_forward — مكتبة ai_forward للغة APL للغة APL",
-  "description": "مكتبة ai_forward للغة APL. كلمات عربية للغة APL تلف حزمة ai_forward.",
-  "entry": "dlab_ai_forward_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dlab-ai-forward"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dlab_ai_forward"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dlab_ai_forward"
+ "name": "dlab_ai_forward",
+ "package": "dlab-ai-forward",
+ "version": "1.0.0",
+ "title": "مكتبة dlab_ai_forward للغة APL",
+ "description": "مكتبة ai_forward للغة APL. كلمات عربية للغة APL تلف حزمة ai_forward.",
+ "entry": "dlab_ai_forward_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dlab-ai-forward"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dlab_ai_forward"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dlab_ai_forward"
 }
