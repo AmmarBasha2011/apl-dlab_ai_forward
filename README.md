@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة dlab_ai_forward للغة APL
 
 مكتبة ai_forward للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ai_forward`.
